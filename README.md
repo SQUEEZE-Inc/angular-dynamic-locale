@@ -131,3 +131,12 @@ $ grunt karma:autotest
 ```
 to run the tests continuously
 
+
+## 検証コマンド
+
+- `bash scripts/verify.sh config` — `node --check karma.conf.js`
+- `bash scripts/verify.sh test` — `npm test`
+
+PRの静的検証にはNode.js 22を使います。既存テストを実行する場合はNode 8.9.1、Grunt、Bower、Karma用ブラウザを準備してください。静的検証の成功でブラウザの挙動の検証を代替することはできません。
+
+最後の引数で対象の完全なSHAを指定できます。結果には実行SHA、コマンド、終了コードを記録します。
